@@ -1,4 +1,4 @@
-# Hi, I'm Mahitha Chowdary 👋
+# Hi, I'm Oleti Mahitha Chowdary 👋
 
 ### Software Developer | AI/ML Enthusiast | Full-Stack Developer
 
